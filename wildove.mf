@@ -1,0 +1,2 @@
+SHA256(wildove.ovf)= b4908c4c1f7ecb053afdd9e938c5a70159ab04deb6ca24a94396f7e0d6f1325e
+SHA256(wildove-disk1.vmdk)= c8e1bee713d1e95dd9d52d9540fe0af80ec8c22d733daa8d1a943ed70b3eaa18
